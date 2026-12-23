@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity Web Player | GTP</title>
+    <title>Grand Prix of Tennis</title>
     <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
   </head>
@@ -103,9 +103,19 @@
 
 
       } else {
-        // Desktop style: Render the game canvas in a window that can be maximized to fullscreen:
-        canvas.style.width = "1024px";
-        canvas.style.height = "1336px";
+        // Desktop style: keep the game's aspect ratio and shrink the canvas so the whole game fits in the window.
+        var fitCanvasToWindow = function() {
+          var scale = Math.min(1, window.innerWidth / 1024, window.innerHeight / 1336);
+          var width = Math.max(1, Math.floor(1024 * scale));
+          var height = Math.max(1, Math.floor(1336 * scale));
+          canvas.style.width = width + "px";
+          canvas.style.height = height + "px";
+          // Whole-pixel position keeps the pixel art sharp.
+          canvas.style.left = Math.floor((window.innerWidth - width) / 2) + "px";
+          canvas.style.top = Math.floor((window.innerHeight - height) / 2) + "px";
+        };
+        fitCanvasToWindow();
+        window.addEventListener("resize", fitCanvasToWindow);
       }
 
       document.querySelector("#unity-loading-bar").style.display = "block";
