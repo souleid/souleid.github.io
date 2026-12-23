@@ -46,11 +46,6 @@
 - Unity와 Android JNI 통신 테스트용 샘플
 - iOS Toast 구현 예정, 모바일 WebView 기능도 추가 테스트 (GamePackageManager by NHN)
 
-### [ObjetLibrary](https://souleid.github.io/Unity/ObjetLibrary) - 3D 도서관 + 미니게임 (Unity 6.2)
-- Unity AI 활용한 아파트 미니 도서관 자료 검색용 3D 메타버스
-- 할로윈 맞이 유령 피하기 미니게임 요소 추가
-- 스프링 카메라, 버추얼 패드 등 구현 / 실제 도서 리스트 입출력 시스템 추가 예정 (Backend 필요)
-
 ### [Grand Prix of Tennis Professionals](https://souleid.github.io/Unity/GTP) - 2D 반응형 인지 게임 (Unity 6.2)
 - 상대의 샷 조합을 예측해 받아치는 반응형 인지 게임
 - UI 연출은 DOTween 등을 사용하지 않고 직접 구현
